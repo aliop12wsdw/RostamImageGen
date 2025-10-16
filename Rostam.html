@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>رستم — تولیدکننده تصویر</title>
+  <link rel="stylesheet" href="Rostam.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="brand">
+        <div class="logo">
+          <img src="Rostam.png" alt="Rostam logo">
+        </div>
+        <div class="title">
+          <h1>رستم — تولیدکننده تصویر</h1>
+          <p class="subtitle">سریع • زیبا • فارسی</p>
+        </div>
+      </div>
+
+      <div class="creator">
+        <div class="eye-outer" title="سازنده: علی اللهوردیزاده">
+          <div class="eye-inner">
+            <span class="eye-name">علی اللهوردیزاده</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="panel">
+      <form id="gen-form" class="form" autocomplete="off">
+        <label class="label">توضیح (Prompt)</label>
+        <input id="prompt" type="text" placeholder="مثال: پرتره سینمایی از یک سرباز افسانه‌ای..." required>
+
+        <div class="row">
+          <button id="generate" type="submit" class="btn">✨ ایجاد تصویر</button>
+          <button id="clear" type="button" class="btn ghost">پاک کردن پیش‌نمایش</button>
+        </div>
+
+        <p id="status" class="status">آماده — توضیح را وارد و روی <strong>ایجاد تصویر</strong> کلیک کنید.</p>
+        <p class="hint">هشدار: کلید API در فایل جاوااسکریپت قرار دارد — برای پروژه عمومی آن را به سرور منتقل کنید.</p>
+      </form>
+    </section>
+
+    <section class="results">
+      <div class="meta">
+        <div>اعتبار باقی‌مانده: <span id="credits">نامشخص</span></div>
+        <div>آخرین خطا: <span id="last-error">—</span></div>
+      </div>
+
+      <div id="gallery" class="gallery"></div>
+    </section>
+
+    <footer class="foot">
+      <div>رنگ‌بندی: زرد و تاریک شیشه‌ای</div>
+      <div class="small">نسخه آزمایشی — کلید را از JS به سرور منتقل کنید.</div>
+    </footer>
+  </main>
+
+  <script src="Rostam.js"></script>
+</body>
+</html>
